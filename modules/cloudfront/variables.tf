@@ -34,7 +34,7 @@ variable "domain_name" {
 
 variable "path_pattern" {
   type    = list(string)
-  default = ["/*.jpg", "/maintenance.html", "/blog/*"]
+  default = ["/*.jpg", "/maintenance.html"]
 }
 
 variable "method" {

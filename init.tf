@@ -23,7 +23,7 @@ provider "aws" {
     tags = merge(
       local.tags,
       {
-        Repo = "https://github.com/DqnielAliu//cf-multi-origin"
+        Repo = "https://github.com/DqnielAliu//cf-multi-origin-x"
       }
     )
 

@@ -3,7 +3,6 @@
 # Project Configuration
 TF_PLAN := terraform.plan
 
-# Terraform Executable
 TF := terraform
 
 # Colors for output
